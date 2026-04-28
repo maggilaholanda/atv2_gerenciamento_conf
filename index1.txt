@@ -1,0 +1,1 @@
+Linha adicionada na branch develop_gc

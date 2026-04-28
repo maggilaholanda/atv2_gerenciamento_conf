@@ -1,0 +1,2 @@
+Arquivo exclusivo da branch develop_gc
+Ultima modificacao antes do merge
